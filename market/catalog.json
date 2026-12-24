@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "name": "JingPlay 插件市场",
+  "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
+  "updatedAt": "2026-12-24T21:53:31Z",
+  "mirrors": [
+    {
+      "name": "GH Proxy · com",
+      "prefix": "https://gh-proxy.com/"
+    },
+    {
+      "name": "GH Proxy · org",
+      "prefix": "https://gh-proxy.org/"
+    }
+  ],
+  "entries": [
+    {
+      "id": "host",
+      "name": "JingPlay 本体",
+      "kind": "host",
+      "description": "JingPlay 移动端本体，兼容 TVBox 配置。",
+      "category": "本体",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "all",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/JingPlay-mobile-universal-v1.0.0.apk",
+          "size": 16361739,
+          "sha256": "c6c9fa1e8b03707d70056f7eedb7de2f20997e27327adcbfbff068e64a134602",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "versionCode": 1000000,
+          "minSdk": 26,
+          "hostApi": 1,
+          "hostAbis": [
+            "arm64-v8a",
+            "armeabi-v7a"
+          ],
+          "hostGuards": {
+            "arm64-v8a": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
+            "armeabi-v7a": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+          }
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "plugin",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/demo-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 66705,
+          "sha256": "f93d18c82d78ce054ec826f1d7b315d7cded2b624484dcab1243f343a5854f8a",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/demo-arm64-v8a-v1.0.0.koreplugin",
+          "size": 66703,
+          "sha256": "5fb28815e3e947320bb9628e8d235302c5b661d8cb76a6f5824b7a4003120aa0",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "ijk",
+      "name": "IJK 播放器",
+      "kind": "plugin",
+      "description": "IJK 播放内核。",
+      "category": "播放器",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/ijk-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 5844624,
+          "sha256": "28e0ef28e86a4d95cbd1c3f1ea38a1e82d7e182a84297a1f7cd01db244472d90",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/ijk-arm64-v8a-v1.0.0.koreplugin",
+          "size": 6253139,
+          "sha256": "5308699289fd3bf2db4d506c8fc99c849a9725f3818ff7afbb82dabe45cbe655",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "java",
+      "name": "Java 运行时",
+      "kind": "plugin",
+      "description": "运行 JAR 爬虫或解析脚本。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/java-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 16203,
+          "sha256": "eee9b57d08dadd29efc551a8d650c56878cb32c995e1e60a4afe37e15267c1bd",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/java-arm64-v8a-v1.0.0.koreplugin",
+          "size": 16201,
+          "sha256": "8bf17f412dbec7c7ba7773d7eee3d65ccc9081366bb7e7e74bbdc18b8a1c31e8",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "media3",
+      "name": "Media3 / Exo 播放器",
+      "kind": "plugin",
+      "description": "基于 Media3 的播放内核，短剧播放需要安装。",
+      "category": "播放器",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/media3-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 13463478,
+          "sha256": "b51610158ebae914ca3e247b4af60ec8200a75996cc98e51a34ea627eb674693",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/media3-arm64-v8a-v1.0.0.koreplugin",
+          "size": 14089385,
+          "sha256": "94ec28f0a3535fddbf360e4644ae1511204cfc8827caa45439f289536056280d",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "description": "加载 index.js.md5 接口与 Node.js 项目。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/node-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 36272507,
+          "sha256": "6eca2ddaf8aaf50ea4f24399594d0daf35c0b19c982848550c3dd2cdb3482743",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/node-arm64-v8a-v1.0.0.koreplugin",
+          "size": 37245514,
+          "sha256": "42396d5a27fc22992b86bceb2d4c833b7fdaabdcabc7cb5c5d62833061dea1b0",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "nodeprojects",
+      "name": "Node.js 项目管理器",
+      "kind": "plugin",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/nodeprojects-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 227927,
+          "sha256": "390bc6c02d686276828c9febbd9fe71e02ca0dabda29e11a51577597dff995e2",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/nodeprojects-arm64-v8a-v1.0.0.koreplugin",
+          "size": 227928,
+          "sha256": "7719791fdadc8175d4d5d9d313d0946244f013b9d37bf95162629357900a042f",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "description": "运行 Python 类 TVBox 接口源。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/python-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 12299116,
+          "sha256": "857e422dc3c8cd7b1934652ee9c6736bcfefb08967e935ff4d51978dffc1cb7b",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/python-arm64-v8a-v1.0.0.koreplugin",
+          "size": 12949250,
+          "sha256": "4737da04f06fa75dc641c102cb591eab029a1988c2761bace18f65ad852acfe7",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "description": "运行 JavaScript 类 TVBox 接口源。",
+      "category": "运行时",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/quickjs-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 880797,
+          "sha256": "c736713304e714264992d54c5c1a16a503a2b83f57558441be25829722231405",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/quickjs-arm64-v8a-v1.0.0.koreplugin",
+          "size": 929596,
+          "sha256": "6d546d326e58f727c6f68c08176eb2f863912d5450bc1ed66477df64e4f183b8",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "ui",
+      "name": "JingPlay 界面",
+      "kind": "plugin",
+      "description": "提供首页、搜索、详情与选集界面。",
+      "category": "界面",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/ui-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 5355022,
+          "sha256": "82e21a11265c786d138cb33d91b291724e7330e47dbff8c99567de48be3b3fe9",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/ui-arm64-v8a-v1.0.0.koreplugin",
+          "size": 5355342,
+          "sha256": "d92ce8c0c9552ffc7716b5bb82870e44e53c2691a163c4485b000785b66d2038",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/zhuiju-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 637733,
+          "sha256": "b249cdddffd90513d0072deaefed966021f14b8bda2fb5a4c252d5038c389407",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.0/zhuiju-arm64-v8a-v1.0.0.koreplugin",
+          "size": 637732,
+          "sha256": "c1db67774cb193c265c65b1ad4dbc304ba4833eac3220cad280e0e8a165807e2",
+          "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    }
+  ]
+}
