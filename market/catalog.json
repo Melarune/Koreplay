@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay 插件市场",
   "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2026-12-24T22:19:02Z",
+  "updatedAt": "2026-12-25T09:35:47Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,6 +21,25 @@
       "description": "JingPlay 移动端本体，兼容 TVBox 配置。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "all",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.1/JingPlay-mobile-universal-v1.0.2.apk",
+          "size": 16390411,
+          "sha256": "ef676f13313768d15bb707656eff710245b16cc99a72159e1c6663c97a5386bd",
+          "publishedAt": "2026-12-25T09:34:47Z",
+          "versionCode": 1000001,
+          "minSdk": 26,
+          "hostApi": 1,
+          "hostAbis": [
+            "arm64-v8a",
+            "armeabi-v7a"
+          ],
+          "hostGuards": {
+            "arm64-v8a": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
+            "armeabi-v7a": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+          }
+        },
         {
           "version": "1.0.1",
           "abi": "all",
@@ -341,6 +360,30 @@
       "description": "提供首页、搜索、详情与选集界面。",
       "category": "界面",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.1/ui-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 5355595,
+          "sha256": "4fda0a5a1c1abd78e46719d06309f361c4aae08c6024b085d92c6ac43954f4d5",
+          "publishedAt": "2026-12-25T09:34:47Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.1/ui-arm64-v8a-v1.0.2.koreplugin",
+          "size": 5355911,
+          "sha256": "699ab7e7b3b26dba2966cb9e6405dcbc2af537aed18f63705d2263befb841332",
+          "publishedAt": "2026-12-25T09:34:47Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        },
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
