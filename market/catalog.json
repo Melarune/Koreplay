@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay 插件市场",
   "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2026-12-25T20:47:31Z",
+  "updatedAt": "2026-12-25T20:47:41Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -457,6 +457,42 @@
       "description": "聚合 QQ 音乐、酷我音乐、网易云音乐的原生音乐播放器：搜索、榜单、歌单、歌词、后台播放与锁屏控制，支持 LX 音源脚本。",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.4.7",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/music-v1.4.7/music-armeabi-v7a-v1.4.7.koreplugin",
+          "size": 340338,
+          "sha256": "87cbb851a6fd2bcfeff5e41d84214870b4f808e9fb36c8a85ecb9dba1855728c",
+          "publishedAt": "2026-12-25T20:47:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.4.7",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/music-v1.4.7/music-arm64-v8a-v1.4.7.koreplugin",
+          "size": 340335,
+          "sha256": "bf57e7d67ff554a9236338c4037b031d5d3bcbf24ac7f3581439ee2ce1771641",
+          "publishedAt": "2026-12-25T20:47:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.4.6",
           "abi": "armeabi-v7a",
