@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay 插件市场",
   "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2026-12-25T10:51:14Z",
+  "updatedAt": "2026-12-25T12:00:24Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -470,6 +470,40 @@
           "size": 5355342,
           "sha256": "d92ce8c0c9552ffc7716b5bb82870e44e53c2691a163c4485b000785b66d2038",
           "publishedAt": "2026-12-24T21:34:11Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851"
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "webpages",
+      "name": "网页",
+      "kind": "plugin",
+      "description": "从底部导航浏览网页，支持媒体资源、搜索与播放。",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/webpages-v1.0.6/webpages-armeabi-v7a-v1.0.6.koreplugin",
+          "size": 102115,
+          "sha256": "5a4c7ab28cdf0db67053eccd3b04820532069469caa7071746fd64fb7c38207d",
+          "publishedAt": "2026-12-25T12:00:17Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a"
+        },
+        {
+          "version": "1.0.6",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/webpages-v1.0.6/webpages-arm64-v8a-v1.0.6.koreplugin",
+          "size": 102113,
+          "sha256": "02d33c309788e6616b0bdcd7235c826f2cd9be66f6db0898760fdd825a19dea3",
+          "publishedAt": "2026-12-25T12:00:17Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
