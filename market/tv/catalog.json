@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay TV 插件市场",
   "description": "JingPlay TV 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2026-12-25T07:55:09Z",
+  "updatedAt": "2026-12-27T11:55:40Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,6 +21,40 @@
       "description": "JingPlay 移动端本体，兼容 TVBox 配置。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.5",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/JingPlay-TV-v1.0.5-armeabi-v7a.apk",
+          "size": 81828699,
+          "sha256": "6c29f7722be8ec5c52685c36222f52cab3e2aab793ef1308490440e62ab29558",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "versionCode": 1000001,
+          "minSdk": 26,
+          "hostApi": 1,
+          "hostAbis": [
+            "armeabi-v7a"
+          ],
+          "hostGuards": {
+            "armeabi-v7a": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2"
+          }
+        },
+        {
+          "version": "1.0.5",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/JingPlay-TV-v1.0.5-arm64-v8a.apk",
+          "size": 84368195,
+          "sha256": "9950947f8a688ab7df68d56cc14637aadb976476e8790b3170648e032e06cf8e",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "versionCode": 1000001,
+          "minSdk": 26,
+          "hostApi": 1,
+          "hostAbis": [
+            "arm64-v8a"
+          ],
+          "hostGuards": {
+            "arm64-v8a": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540"
+          }
+        },
         {
           "version": "1.0.1",
           "abi": "all",
@@ -63,6 +97,90 @@
       "icon": ""
     },
     {
+      "id": "audio",
+      "name": "听书",
+      "kind": "plugin",
+      "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/audio-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 126975,
+          "sha256": "54f556199afa0b1f4eb3122d54c4025db27a5c11842899a99499a554cc248917",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/audio-arm64-v8a-v1.0.0.koreplugin",
+          "size": 126971,
+          "sha256": "c7621e51c387f5b75f5833f3db5eaae2158eb60cf85fa8a8fa4e894aa3950925",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "comic",
+      "name": "漫画",
+      "kind": "plugin",
+      "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/comic-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 162240,
+          "sha256": "a78ce89bbcf04c11cf8ae486142bc40d73b81e4a889daea2feebfe20e804babf",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/comic-arm64-v8a-v1.0.0.koreplugin",
+          "size": 162239,
+          "sha256": "87a001ae9835162678a4d9ee3961ae1600038017b1a5f3d4b9f8f59c44229a8b",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        }
+      ],
+      "icon": ""
+    },
+    {
       "id": "demo",
       "name": "计算器 Demo",
       "kind": "plugin",
@@ -79,7 +197,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -91,7 +212,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -113,7 +237,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -125,7 +252,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -147,7 +277,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -159,7 +292,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -172,6 +308,38 @@
       "category": "播放器",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/media3-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 13463835,
+          "sha256": "5e8a48ebc99879d416a73a5374c689a8019443692d932468539f44f42434afc5",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/media3-arm64-v8a-v1.0.2.koreplugin",
+          "size": 14089752,
+          "sha256": "2e3b6e1d4fa03d623879d0c1ca6ae5b88ac5c25973c37e2890e54ba2ef17d014",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
           "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.1/media3-armeabi-v7a-v1.0.0.koreplugin",
@@ -181,7 +349,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -193,7 +364,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -215,7 +389,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -227,7 +404,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -240,6 +420,38 @@
       "category": "扩展",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/nodeprojects-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 227921,
+          "sha256": "da015f3cd4cdde51794be4a05fce3784250918d77c18f886b6d2718d139f3025",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/nodeprojects-arm64-v8a-v1.0.2.koreplugin",
+          "size": 227920,
+          "sha256": "07ec7fc86d560936fdc9d684f693914a89f990e08c374c3b87478c2444e6e7c8",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
           "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.1/nodeprojects-armeabi-v7a-v1.0.0.koreplugin",
@@ -249,7 +461,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -261,7 +476,52 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "novel",
+      "name": "小说",
+      "kind": "plugin",
+      "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
+      "category": "扩展",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/novel-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 157603,
+          "sha256": "08a5b21aea2e8e36b0db9732ec49c16651f83bb7d3689aa9d32940cf508ca58c",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/novel-arm64-v8a-v1.0.0.koreplugin",
+          "size": 157599,
+          "sha256": "d01f9c94f48efc4999c24ef5a3e8f5b9a34990aecebaae3459b62379484b3268",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
         }
       ],
       "icon": ""
@@ -283,7 +543,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -295,7 +558,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -308,6 +574,38 @@
       "category": "运行时",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/quickjs-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 883648,
+          "sha256": "249d868a9f4801053aabccc98f55e37fb10c7804473f40e3e27c10af80baa742",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/quickjs-arm64-v8a-v1.0.2.koreplugin",
+          "size": 932444,
+          "sha256": "21cf6e72ee60c7cbeaded8d72a273521ee2da07dbeb58d71c2d1409bd9a0aca3",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
           "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.1/quickjs-armeabi-v7a-v1.0.0.koreplugin",
@@ -317,7 +615,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -329,7 +630,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -342,6 +646,38 @@
       "category": "界面",
       "versions": [
         {
+          "version": "1.0.5",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/ui-tv-armeabi-v7a-v1.0.5.koreplugin",
+          "size": 3179131,
+          "sha256": "cca7a6e68a97e5476e26c0cc3173940b17632e50f3e5aa31d3c720e62b5475ed",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.5",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/ui-tv-arm64-v8a-v1.0.5.koreplugin",
+          "size": 3179445,
+          "sha256": "e3fd120da2c2564365f1ebadf1a725dbecd58c30d6b5b3d5d02719076717c766",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
           "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.2/ui-tv-armeabi-v7a-v1.0.1.koreplugin",
@@ -351,7 +687,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.1",
@@ -363,7 +702,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -375,7 +717,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -387,7 +732,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
@@ -400,6 +748,38 @@
       "category": "扩展",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/zhuiju-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 638032,
+          "sha256": "0518599a1c1bc772f281fb7337e2bf8ae1398c474c31ac8b7414a1bb24607527",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "eb5c11146ad6720867c18a8060371626eea9067d7425b37f9e6abea8695a53e2",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.5/zhuiju-arm64-v8a-v1.0.2.koreplugin",
+          "size": 638030,
+          "sha256": "8275cd66f272afd75678ae97f779c926ea9c9152947e06894d4c29033d51365f",
+          "publishedAt": "2026-12-27T11:53:49Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "e333fc386ca0b70bc31ede3a63997aa0b0fc00b9c67adeb8aceb399fe8e4f540",
+          "incompatibleHostVersions": [
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
           "url": "https://github.com/Melarune/Koreplay/releases/download/tv-v1.0.1-build.1/zhuiju-armeabi-v7a-v1.0.0.koreplugin",
@@ -409,7 +789,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac"
+          "guardSha256": "e9aab6a9a474f73aef4861fc6aa47d7a2e8cfe08a1f074305f4f9a9aa41343ac",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         },
         {
           "version": "1.0.0",
@@ -421,7 +804,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966"
+          "guardSha256": "54aa8dfabd417e6b5894cc467a68221a80eab54eb834fdc1b227a74b7475e966",
+          "incompatibleHostVersions": [
+            "1.0.5"
+          ]
         }
       ],
       "icon": ""
