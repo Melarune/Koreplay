@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay 插件市场",
   "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2026-12-27T16:29:38Z",
+  "updatedAt": "2026-12-27T14:15:21Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,44 +21,6 @@
       "description": "JingPlay 移动端本体，兼容 TVBox 配置。",
       "category": "本体",
       "versions": [
-        {
-          "version": "1.0.11",
-          "abi": "all",
-          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.9/JingPlay-mobile-universal-v1.0.11.apk",
-          "size": 16795915,
-          "sha256": "5f318ef75865158146901fc22184b67b8153be22710de1d1cd047daec39c552c",
-          "publishedAt": "2026-12-27T16:28:33Z",
-          "versionCode": 1000001,
-          "minSdk": 26,
-          "hostApi": 1,
-          "hostAbis": [
-            "arm64-v8a",
-            "armeabi-v7a"
-          ],
-          "hostGuards": {
-            "arm64-v8a": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
-            "armeabi-v7a": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8"
-          }
-        },
-        {
-          "version": "1.0.10",
-          "abi": "all",
-          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.8/JingPlay-mobile-universal-v1.0.10.apk",
-          "size": 16795915,
-          "sha256": "720bc663df133857d63d2bc77f653ad93d370bf72ff42efbc8fbe2e590cbe3d4",
-          "publishedAt": "2026-12-27T15:47:10Z",
-          "versionCode": 1000001,
-          "minSdk": 26,
-          "hostApi": 1,
-          "hostAbis": [
-            "arm64-v8a",
-            "armeabi-v7a"
-          ],
-          "hostGuards": {
-            "arm64-v8a": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
-            "armeabi-v7a": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8"
-          }
-        },
         {
           "version": "1.0.9",
           "abi": "all",
@@ -380,8 +342,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -401,8 +361,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -468,8 +426,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -489,8 +445,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -556,8 +510,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -577,8 +529,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -716,8 +666,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -737,8 +685,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -948,8 +894,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -969,8 +913,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -990,8 +932,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1011,8 +951,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1032,8 +970,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1053,8 +989,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1074,8 +1008,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1095,8 +1027,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1116,8 +1046,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1137,8 +1065,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1158,8 +1084,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1179,8 +1103,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1200,8 +1122,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1221,8 +1141,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1242,8 +1160,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1263,8 +1179,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1284,8 +1198,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1305,8 +1217,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1326,8 +1236,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1347,8 +1255,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1368,8 +1274,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1389,8 +1293,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1410,8 +1312,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1431,8 +1331,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1498,8 +1396,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1519,8 +1415,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1586,8 +1480,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1607,8 +1499,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1720,8 +1610,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1741,8 +1629,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1844,8 +1730,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1865,8 +1749,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -1884,78 +1766,6 @@
       "description": "提供首页、搜索、详情与选集界面。",
       "category": "界面",
       "versions": [
-        {
-          "version": "1.0.11",
-          "abi": "armeabi-v7a",
-          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.9/ui-armeabi-v7a-v1.0.11.koreplugin",
-          "size": 5724177,
-          "sha256": "8234845c7515767548b87f9d472bd55abd66dab098d7d8834c35183235f65175",
-          "publishedAt": "2026-12-27T16:28:33Z",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
-          "incompatibleHostVersions": [
-            "1.0.3",
-            "1.0.2",
-            "1.0.1",
-            "1.0.0"
-          ]
-        },
-        {
-          "version": "1.0.11",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.9/ui-arm64-v8a-v1.0.11.koreplugin",
-          "size": 5724487,
-          "sha256": "f8087c38eceecd250693066a0a9e2097f4a91fd995dbdd96b131bd3bca4549a5",
-          "publishedAt": "2026-12-27T16:28:33Z",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
-          "incompatibleHostVersions": [
-            "1.0.3",
-            "1.0.2",
-            "1.0.1",
-            "1.0.0"
-          ]
-        },
-        {
-          "version": "1.0.10",
-          "abi": "armeabi-v7a",
-          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.8/ui-armeabi-v7a-v1.0.10.koreplugin",
-          "size": 5724185,
-          "sha256": "7d2396042e98edeff241272a545d44466fcdc73b04af669da4523289cd69e68b",
-          "publishedAt": "2026-12-27T15:47:10Z",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
-          "incompatibleHostVersions": [
-            "1.0.3",
-            "1.0.2",
-            "1.0.1",
-            "1.0.0"
-          ]
-        },
-        {
-          "version": "1.0.10",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.8/ui-arm64-v8a-v1.0.10.koreplugin",
-          "size": 5724497,
-          "sha256": "3b5b85f2bb1565f463a4c2e47be900b355341a599993572b70a91141806f5af4",
-          "publishedAt": "2026-12-27T15:47:10Z",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
-          "incompatibleHostVersions": [
-            "1.0.3",
-            "1.0.2",
-            "1.0.1",
-            "1.0.0"
-          ]
-        },
         {
           "version": "1.0.9",
           "abi": "armeabi-v7a",
@@ -2148,8 +1958,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2169,8 +1977,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2190,8 +1996,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2211,8 +2015,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2232,8 +2034,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2253,8 +2053,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2274,8 +2072,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2295,8 +2091,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2398,8 +2192,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2419,8 +2211,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2522,8 +2312,6 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
@@ -2543,8 +2331,6 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
-            "1.0.11",
-            "1.0.10",
             "1.0.9",
             "1.0.8",
             "1.0.7",
