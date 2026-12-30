@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay 插件市场",
   "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2026-12-28T14:08:32Z",
+  "updatedAt": "2026-12-30T22:29:42Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,6 +21,25 @@
       "description": "JingPlay 移动端本体，兼容 TVBox 配置。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.12",
+          "abi": "all",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/JingPlay-mobile-universal-v1.0.12.apk",
+          "size": 19175937,
+          "sha256": "299a6c23284ff36dcf72c7f7db7ff3c3e6d355a5619eefe39398063f5e99d2ca",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "versionCode": 1000001,
+          "minSdk": 26,
+          "hostApi": 1,
+          "hostAbis": [
+            "arm64-v8a",
+            "armeabi-v7a"
+          ],
+          "hostGuards": {
+            "arm64-v8a": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+            "armeabi-v7a": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8"
+          }
+        },
         {
           "version": "1.0.11",
           "abi": "all",
@@ -241,6 +260,42 @@
       "category": "扩展",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/audio-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 199966,
+          "sha256": "461a07e50acc3a5c3574ac4861de984488dbccc5306c55c0a090ab717d123d77",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/audio-arm64-v8a-v1.0.2.koreplugin",
+          "size": 199961,
+          "sha256": "9efc7a0fd8ef5a102f57179ecb760e545b40d2fcfaed6fd5d2e15bf46731ce49",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
           "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.9/audio-armeabi-v7a-v1.0.1.koreplugin",
@@ -322,6 +377,42 @@
       "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/comic-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 217641,
+          "sha256": "4eaf1d1631ff545e5bc21a6e34840a255935c522f39f6d4b74558e2d1de961e2",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/comic-arm64-v8a-v1.0.2.koreplugin",
+          "size": 217637,
+          "sha256": "b08c6fbe7f07b4875965133c62aee9c4b5573d3a37680d7b6fc36e8982ce2970",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
@@ -452,6 +543,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -473,6 +565,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -540,6 +633,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -561,6 +655,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -580,6 +675,42 @@
       "description": "运行 JAR 爬虫或解析脚本。",
       "category": "运行时",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/java-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 16200,
+          "sha256": "0be8ff927f6d65adb20078123a4bdcc41d1da6c126e754905f00788c33ae1f12",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/java-arm64-v8a-v1.0.2.koreplugin",
+          "size": 16200,
+          "sha256": "a711d63fc9192dfb7d6fc83139f855d1119329e711799d5610725b2689be9f16",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
@@ -628,6 +759,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -649,6 +781,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -668,6 +801,42 @@
       "description": "基于 Media3 的播放内核，短剧播放需要安装。",
       "category": "播放器",
       "versions": [
+        {
+          "version": "1.0.5",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/media3-armeabi-v7a-v1.0.5.koreplugin",
+          "size": 13465010,
+          "sha256": "edcb394e9a190cf93e0ace7f4c519280bd56d863486747c33f435c1b2cbcc442",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.5",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/media3-arm64-v8a-v1.0.5.koreplugin",
+          "size": 14090923,
+          "sha256": "e0aab026d364d7eb579540d914d588f062e1dc9fefaab966384d5871424e9926",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.3",
           "abi": "armeabi-v7a",
@@ -788,6 +957,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -809,6 +979,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1020,6 +1191,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1041,6 +1213,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1062,6 +1235,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1083,6 +1257,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1104,6 +1279,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1125,6 +1301,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1146,6 +1323,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1167,6 +1345,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1188,6 +1367,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1209,6 +1389,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1230,6 +1411,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1251,6 +1433,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1272,6 +1455,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1293,6 +1477,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1314,6 +1499,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1335,6 +1521,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1356,6 +1543,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1377,6 +1565,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1398,6 +1587,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1419,6 +1609,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1440,6 +1631,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1461,6 +1653,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1482,6 +1675,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1503,6 +1697,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1570,6 +1765,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1591,6 +1787,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1610,6 +1807,42 @@
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/nodeprojects-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 228221,
+          "sha256": "f2fe9e896da0486fc31124f346e9b970f3bceaa4bcd09c719d2f943019d4873f",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/nodeprojects-arm64-v8a-v1.0.2.koreplugin",
+          "size": 228219,
+          "sha256": "a7afd8ee560ff348e61c496f6b3db26e085384acb0bec4348b29fa80b7b1cb92",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
@@ -1658,6 +1891,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1679,6 +1913,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1698,6 +1933,42 @@
       "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/novel-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 253908,
+          "sha256": "40e6cf73bda744c7b20c7f1f1dfa33dcde7eb949236feb3c163af5beac216a10",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/novel-arm64-v8a-v1.0.2.koreplugin",
+          "size": 253902,
+          "sha256": "c2be62dec2d8c79a7f603b325c9b881701ef184fc1499041e554be07eb144fe3",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
@@ -1828,6 +2099,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1849,6 +2121,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1952,6 +2225,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1973,6 +2247,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -1992,6 +2267,42 @@
       "description": "提供首页、搜索、详情与选集界面。",
       "category": "界面",
       "versions": [
+        {
+          "version": "1.0.12",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/ui-armeabi-v7a-v1.0.12.koreplugin",
+          "size": 6206937,
+          "sha256": "8837f8f567da576ef4200524f987d6bb41b002a8eb0e3c10b07353713a9836cb",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.12",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/ui-arm64-v8a-v1.0.12.koreplugin",
+          "size": 6207258,
+          "sha256": "0139ee740970ba0d29731783567762f0ba0db86b777f19963283cf3d9cd6390a",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.11",
           "abi": "armeabi-v7a",
@@ -2256,6 +2567,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2277,6 +2589,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2298,6 +2611,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2319,6 +2633,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2340,6 +2655,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2361,6 +2677,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2382,6 +2699,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2403,6 +2721,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2542,6 +2861,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2563,6 +2883,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2582,6 +2903,42 @@
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.3",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/zhuiju-armeabi-v7a-v1.0.3.koreplugin",
+          "size": 660196,
+          "sha256": "7c72b213fb54ce21f74d94d381cf911c96fc851689d49922df16ad061c657217",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.3",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.10/zhuiju-arm64-v8a-v1.0.3.koreplugin",
+          "size": 660192,
+          "sha256": "842152a20d8e99b8dd1fdcefe73be3ccfa432838c4985aa4f6cde45d666b985c",
+          "publishedAt": "2026-12-30T22:28:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.2",
           "abi": "armeabi-v7a",
@@ -2666,6 +3023,7 @@
           "maxHostApi": 1,
           "guardSha256": "0f0bfee2f6e015cd3e38799849e15a04290fde938c7fa50e0322f5ea1a91ef0a",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
@@ -2687,6 +3045,7 @@
           "maxHostApi": 1,
           "guardSha256": "28cc031dd6c3e165630f269ae1cd953578cf3005d8b06bbcf42553c6fd5a5851",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10",
             "1.0.9",
