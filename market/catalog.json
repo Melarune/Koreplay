@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "JingPlay 插件市场",
   "description": "JingPlay 本体与插件发行目录，所有安装包均经同一发布证书签名。",
-  "updatedAt": "2027-01-01T11:41:49Z",
+  "updatedAt": "2027-01-02T15:26:18Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -606,6 +606,42 @@
       "description": "按剧集和画质保存视频，支持多任务并发、多线程加速、边下边播、断点续传与空间管理",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.1",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.12/download-armeabi-v7a-v1.0.1.koreplugin",
+          "size": 223638,
+          "sha256": "3c67aba90ed115ec05c9442532fcaf59e971ee2e52d9bfde13f67f0094070d49",
+          "publishedAt": "2027-01-02T15:25:04Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.1",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.12/download-arm64-v8a-v1.0.1.koreplugin",
+          "size": 223636,
+          "sha256": "be3ee9c5ba0a5e9a5d2439671618bb943afba4ae371458e5e3ccd213dba0fd22",
+          "publishedAt": "2027-01-02T15:25:04Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
@@ -2408,6 +2444,42 @@
       "description": "提供首页、搜索、详情与选集界面。",
       "category": "界面",
       "versions": [
+        {
+          "version": "1.0.15",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.12/ui-armeabi-v7a-v1.0.15.koreplugin",
+          "size": 6203502,
+          "sha256": "802d9bc01eafd33416b180734ac267be8a0c6e695dd775b29b669ec45736317d",
+          "publishedAt": "2027-01-02T15:25:04Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "cfb2f99f130e792519d66f62573f798118816122c4c4dfca37ed88f6683d43a8",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
+        {
+          "version": "1.0.15",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Melarune/Koreplay/releases/download/v1.0.1-build.12/ui-arm64-v8a-v1.0.15.koreplugin",
+          "size": 6203815,
+          "sha256": "ac46e4cea97e95b17e90168b062af80ef9ec807a9b8b7b4e1749012e61bfdc50",
+          "publishedAt": "2027-01-02T15:25:04Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "4cc4610b18543ff72bbf759c39c9d7bd5a7c60029f6f391c75dd04533f75ff74",
+          "incompatibleHostVersions": [
+            "1.0.3",
+            "1.0.2",
+            "1.0.1",
+            "1.0.0"
+          ]
+        },
         {
           "version": "1.0.13",
           "abi": "armeabi-v7a",
